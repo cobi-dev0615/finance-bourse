@@ -5,6 +5,7 @@ A responsive and visually appealing Finance Dashboard to display financial data,
 ## 📸 Screenshot
 
 ### 💻 Dashboard View
+
 A clean and detailed dashboard to monitor financial data and market trends:
 
 ![Dashboard View](https://github.com/frau-azadeh/finance-bourse/blob/master/dashboard.png)
