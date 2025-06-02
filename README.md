@@ -67,37 +67,37 @@ Navigate to http://localhost:3000 in your browser.
 
 ## Folder Structure
 
-finance-dashboard/
-├── public/
-├── src/
-│ ├── components/
-│ │ ├── BarChart.tsx
-│ │ ├── DataTable.tsx
-│ │ ├── DonutChart.tsx
-│ │ ├── Footer.tsx
-│ │ ├── MetricBox.tsx
-│ │ ├── Pagination.tsx
-│ │ ├── PriceTable.tsx
-│ │ ├── SearchBar.tsx
-│ │ ├── Sidebar.tsx
-│ ├── context/
-│ │ ├── ThemeContext.tsx
-│ ├── hooks/
-│ │ ├── useFetchData.ts
-│ │ ├── usePaginatedData.ts
-│ │ ├── useIndustryMetrics.ts
-│ │ ├── useTopAndLowestPrices.ts
-│ ├── pages/
-│ │ ├── Dashboard.tsx
-│ ├── services/
-│ │ ├── dataService.ts
-│ ├── styles/
-│ │ ├── globals.css
-│ ├── tailwind.config.js
-│
-├── package.json
-├── tsconfig.json
-├── README.md
+    finance-dashboard/
+    ├── public/
+    ├── src/
+    │ ├── components/
+    │ │ ├── BarChart.tsx
+    │ │ ├── DataTable.tsx
+    │ │ ├── DonutChart.tsx
+    │ │ ├── Footer.tsx
+    │ │ ├── MetricBox.tsx
+    │ │ ├── Pagination.tsx
+    │ │ ├── PriceTable.tsx
+    │ │ ├── SearchBar.tsx
+    │ │ ├── Sidebar.tsx
+    │ ├── context/
+    │ │ ├── ThemeContext.tsx
+    │ ├── hooks/
+    │ │ ├── useFetchData.ts
+    │ │ ├── usePaginatedData.ts
+    │ │ ├── useIndustryMetrics.ts
+    │ │ ├── useTopAndLowestPrices.ts
+    │ ├── pages/
+    │ │ ├── Dashboard.tsx
+    │ ├── services/
+    │ │ ├── dataService.ts
+    │ ├── styles/
+    │ │ ├── globals.css
+    │ ├── tailwind.config.js
+    │
+    ├── package.json
+    ├── tsconfig.json
+    ├── README.md
 
 ## Environment Variables
 
